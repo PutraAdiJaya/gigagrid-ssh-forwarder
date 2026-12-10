@@ -9,5 +9,12 @@
   "author": {
     "name": "Wijayadi Saputra",
     "email": "44384563+PutraAdiJayaSoftware@users.noreply.github.com"
+  },
+  "info": {
+    "productVersion": "1.0.0",
+    "companyName": "Wijayadi Saputra",
+    "productName": "SSH Tunnel Manager",
+    "copyright": "Copyright © 2026 Wijayadi Saputra",
+    "comments": "Lightweight cross-platform SSH tunnel manager"
   }
 }
